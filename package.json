@@ -1,0 +1,59 @@
+{
+  "name": "isomorphic-mermaid",
+  "version": "0.1.0",
+  "description": "Mermaid with a pre-configured DOM so you can render diagrams in Node.js without Puppeteer/Playwright or other headless browsers.",
+  "type": "module",
+  "main": "dist/main.js",
+  "types": "dist/main.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/main.d.ts",
+      "import": "./dist/main.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tani/isomorphic-mermaid.git"
+  },
+  "homepage": "https://github.com/tani/isomorphic-mermaid#readme",
+  "bugs": {
+    "url": "https://github.com/tani/isomorphic-mermaid/issues"
+  },
+  "keywords": [
+    "mermaid",
+    "diagram",
+    "svg",
+    "jsdom",
+    "dompurify",
+    "isomorphic",
+    "server"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dompurify": "^3.3.0",
+    "jsdom": "^27.2.0",
+    "mermaid": "^11.12.1",
+    "svgdom": "^0.1.22"
+  },
+  "devDependencies": {
+    "@types/dompurify": "^3.2.0",
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "^24.10.1",
+    "@types/svgdom": "^0.1.2",
+    "typescript": "^5.9.3"
+  }
+}
