@@ -12,7 +12,7 @@ Object.assign(createDOMPurify, DOMPurify);
 const svgWindow = createHTMLWindow();
 Object.assign(globalThis, { window: svgWindow, document: svgWindow.document });
 
-const initialize = (config: Partial<MermaidConfig>) => (
+const initialize = (config: MermaidConfig = {}) => (
   mermaid.initialize({
     htmlLabels: false,
     flowchart: {

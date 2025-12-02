@@ -1,6 +1,6 @@
 {
   "name": "isomorphic-mermaid",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mermaid with a pre-configured DOM so you can render diagrams in Node.js without Puppeteer/Playwright or other headless browsers.",
   "type": "module",
   "main": "dist/main.js",
